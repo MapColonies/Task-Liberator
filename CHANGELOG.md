@@ -2,6 +2,22 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [2.0.0](https://github.com/MapColonies/Task-Liberator/compare/v1.4.0...v2.0.0) (2026-12-15)
+
+
+### ⚠ BREAKING CHANGES
+
+* set the service to work as cron-job (#28)
+
+### Features
+
+* set the service to work as cron-job ([#28](https://github.com/MapColonies/Task-Liberator/issues/28)) ([0ba5cd1](https://github.com/MapColonies/Task-Liberator/commit/0ba5cd1cb75c12e25d2392bcbe4bd6a897c9e257))
+
+
+### Bug Fixes
+
+* **helm:** add mclabels to pod template labels ([#30](https://github.com/MapColonies/Task-Liberator/issues/30)) ([e9ef876](https://github.com/MapColonies/Task-Liberator/commit/e9ef876bdcba8f74d75cea9d3aeb73a1d8203912))
+
 ## [1.4.0](https://github.com/MapColonies/task-liberator/compare/v1.3.1...v1.4.0) (2024-11-24)
 
 
