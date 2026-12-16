@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## [2.0.1](https://github.com/MapColonies/Task-Liberator/compare/v2.0.0...v2.0.1) (2026-12-16)
+
+
+### Bug Fixes
+
+* **ci:** fix shared workflow refs, use common scope, add release-please ([#31](https://github.com/MapColonies/Task-Liberator/issues/31)) ([852c0fa](https://github.com/MapColonies/Task-Liberator/commit/852c0fa24abd6048caa52522b334dfec8fbe5784))
+
 ## [2.0.0](https://github.com/MapColonies/Task-Liberator/compare/v1.4.0...v2.0.0) (2026-12-15)
 
 

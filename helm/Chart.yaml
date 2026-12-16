@@ -2,8 +2,8 @@ apiVersion: v2
 name: task-liberator
 description: A Helm chart for task-liberator service
 type: application
-version: 2.0.0
-appVersion: 2.0.0
+version: 2.0.1
+appVersion: 2.0.1
 dependencies:
   - name: mclabels
     version: 1.0.1
